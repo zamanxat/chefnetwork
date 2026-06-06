@@ -1,0 +1,10 @@
+{
+  "name": "chefnetwork",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Chef Network — один index.html + vanilla JS",
+  "scripts": {
+    "dev": "npx serve -s . -l 5173",
+    "start": "npm run dev"
+  }
+}

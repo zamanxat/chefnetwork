@@ -1,0 +1,11 @@
+# Chef Network — индекстеу
+User-agent: *
+Allow: /
+
+# Кабинет жеке аймақ; іздеу нәтижесінде басымдық бермейміз (қосымша noindex React арқылы қосуға болады)
+Disallow: /cabinet
+
+Sitemap: https://chefnetwork.kz/sitemap.xml
+
+# Yandex / аймақтық іздеуге қосымша (кей жүйелер елемейді, зиянсыз)
+Host: https://chefnetwork.kz

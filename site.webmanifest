@@ -1,0 +1,17 @@
+{
+  "name": "Chef Network",
+  "short_name": "Chef Network",
+  "description": "Chef Network: профессиональные повара Казахстана, рейтинг, турниры и каталог.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#1a1510",
+  "theme_color": "#1f1812",
+  "icons": [
+    {
+      "src": "/favicon-32.jpg",
+      "sizes": "32x32",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
